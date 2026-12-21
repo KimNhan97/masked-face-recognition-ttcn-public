@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-03T12:57:44",
+  "os": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 26 Model 36 Stepping 0, AuthenticAMD",
+  "cpu_count_logical": 24,
+  "ram_total_gb": 27.62,
+  "python": "3.12.0",
+  "torch": "2.13.0+cpu",
+  "opencv": "5.0.0",
+  "device": "cpu",
+  "note_srt": "Self-restrained-Triplet-Loss (SRT) repository only provides downstream SingleLayerModel EUM heads trained on InsightFace MXNet (model-r100-ii / model-mobilefacenet) embeddings. The matching backbone checkpoint was unavailable in the evaluated setup. SRT was excluded from the numerical comparison."
+}

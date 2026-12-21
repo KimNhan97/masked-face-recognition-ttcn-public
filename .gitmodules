@@ -1,0 +1,12 @@
+[submodule "ElasticFace"]
+	path = ElasticFace
+	url = https://github.com/fdbtrs/ElasticFace
+[submodule "FocusFace"]
+	path = FocusFace
+	url = https://github.com/NetoPedro/FocusFace
+[submodule "Self-restrained-Triplet-Loss"]
+	path = Self-restrained-Triplet-Loss
+	url = https://github.com/fdbtrs/Self-restrained-Triplet-Loss
+[submodule "masked-face-recognition-kd"]
+	path = masked-face-recognition-kd
+	url = https://github.com/fdbtrs/Masked-Face-Recognition-KD.git

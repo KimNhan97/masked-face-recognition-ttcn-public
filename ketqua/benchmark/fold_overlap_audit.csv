@@ -1,0 +1,31 @@
+Protocol,Dataset,Fold,Train_Pairs,Train_Idents,Train_Images,Test_Pairs,Test_Idents,Test_Images,Overlap_Idents,Overlap_Images
+"KFold(10, shuffle=False)",MFR2,1,763,53,265,85,49,126,49,125
+"KFold(10, shuffle=False)",MFR2,2,763,53,265,85,41,123,41,122
+"KFold(10, shuffle=False)",MFR2,3,763,53,264,85,42,122,42,120
+"KFold(10, shuffle=False)",MFR2,4,763,53,264,85,45,128,45,126
+"KFold(10, shuffle=False)",MFR2,5,763,53,265,85,43,127,43,126
+"KFold(10, shuffle=False)",MFR2,6,763,53,265,85,41,116,41,115
+"KFold(10, shuffle=False)",MFR2,7,763,53,265,85,45,123,45,122
+"KFold(10, shuffle=False)",MFR2,8,763,53,263,85,42,127,42,124
+"KFold(10, shuffle=False)",MFR2,9,764,53,264,84,43,122,43,120
+"KFold(10, shuffle=False)",MFR2,10,764,53,265,84,46,126,46,125
+Strict_5Fold_IdentityDisjoint,MFR2,1,615,42,209,100,10,49,0,0
+Strict_5Fold_IdentityDisjoint,MFR2,2,550,42,202,139,11,56,0,0
+Strict_5Fold_IdentityDisjoint,MFR2,3,611,42,211,104,11,49,0,0
+Strict_5Fold_IdentityDisjoint,MFR2,4,668,43,219,67,9,38,0,0
+Strict_5Fold_IdentityDisjoint,MFR2,5,615,43,213,105,10,44,0,0
+"KFold(10, shuffle=False)",RMFRD_eval,1,900,98,644,100,76,179,76,161
+"KFold(10, shuffle=False)",RMFRD_eval,2,900,98,647,100,76,171,76,156
+"KFold(10, shuffle=False)",RMFRD_eval,3,900,98,652,100,74,172,74,162
+"KFold(10, shuffle=False)",RMFRD_eval,4,900,98,646,100,78,171,78,155
+"KFold(10, shuffle=False)",RMFRD_eval,5,900,98,648,100,79,174,79,160
+"KFold(10, shuffle=False)",RMFRD_eval,6,900,98,643,100,79,170,79,151
+"KFold(10, shuffle=False)",RMFRD_eval,7,900,98,644,100,80,179,80,161
+"KFold(10, shuffle=False)",RMFRD_eval,8,900,98,650,100,77,172,77,160
+"KFold(10, shuffle=False)",RMFRD_eval,9,900,98,650,100,74,173,74,161
+"KFold(10, shuffle=False)",RMFRD_eval,10,900,98,638,100,73,176,73,152
+Strict_5Fold_IdentityDisjoint,RMFRD_eval,1,702,78,521,120,20,111,0,0
+Strict_5Fold_IdentityDisjoint,RMFRD_eval,2,699,78,519,133,20,125,0,0
+Strict_5Fold_IdentityDisjoint,RMFRD_eval,3,728,78,517,101,20,115,0,0
+Strict_5Fold_IdentityDisjoint,RMFRD_eval,4,727,79,513,111,19,113,0,0
+Strict_5Fold_IdentityDisjoint,RMFRD_eval,5,729,79,522,120,19,114,0,0

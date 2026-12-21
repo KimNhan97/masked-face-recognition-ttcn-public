@@ -1,0 +1,10 @@
+# Paths are relative to this configuration file.
+source: inputs/example.jpg
+model: yolov11n-face.pt
+blacklist_dir: references
+output_dir: runs/demo
+recognition_backend: dlib
+recognition_threshold: 0.55
+conf: 0.25
+imgsz: 640
+min_size: 30
