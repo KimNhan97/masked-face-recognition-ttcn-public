@@ -21,7 +21,7 @@ python audit_cv.py
 
 Nếu đã clone thiếu submodule, chạy `git submodule update --init --recursive`. Thư viện face-recognition-models 0.3.0 cần pkg_resources nên phải giữ setuptools 80.9.0 trong venv. Cảnh báo ngừng hỗ trợ API này có thể xuất hiện. Máy khác chưa có wheel dlib phù hợp có thể cần CMake và MSVC Build Tools để biên dịch. Các phiên bản trực tiếp trong requirements.txt dùng cho test và tái tính. Phiên bản đo gốc được lưu riêng.
 
-## Bốn mức kiểm chứng
+## Ba mức kiểm chứng
 
 1. **Kiểm thử đơn vị** dùng dữ liệu nhỏ hoặc mô phỏng, không mở camera.
 2. **Tái tính từ điểm có sẵn** dùng mười tệp `ketqua/benchmark/predictions_*.csv`. Lệnh với --identity-disjoint-only tái tạo benchmark_identity_disjoint.csv và fold_overlap_audit.csv theo giao thức gốc. Chạy thêm audit_cv.py để tính lại từ cột score, bỏ qua y_pred và fold_threshold. Kết quả trong runs/audit gồm audit_metrics.csv và audit_folds.csv. Bản tham chiếu nằm trong ketqua/benchmark.
